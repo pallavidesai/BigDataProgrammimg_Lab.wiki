@@ -80,6 +80,60 @@
 
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab1/Docs/Output2.JPG)
 
+## Use Case 2 : Hive 
+
+### Creating Hive table and performing queries on super heroes data set:
+
+### Creating the table 
+
+### Populate the table 
+
+### Query 1 : Get heroes list that does DC publisher 
+### select name from hero where publisher LIKE 'DC%' LIMIT;
+
+### Query 2 : Short, tall and too tall categorizing based on height 
+### select name, CASE WHEN height BETWEEN -100 AND 10 THEN 'average' WHEN height BETWEEN 11 AND 100 THEN 'over_height' WHEN height BETWEEN 200 AND 300 THEN 'tall' ELSE 'Bamboo' END AS name,height from super_hero LIMIT 5;
+
+### Query 3: Getting average weight of hero s that have yellow colored eye
+### select avg(weight) from hero where eye_color ="yellow";
+
+### Query 4 : Selecting the tallest super hero
+### select max(height) from hero;
+
+### Query 5 : Counting number of heroes that have good alignment
+### select 'alignment',count(*) from hero where alignment = 'good';
+
+### Query 6 : Count of members in each race
+### select race,count(*) from hero group by race;
+
+### Query 7 : DC hero who is blonde 
+### Select name,hair_color from hero where publisher LIKE "DC%" and hair_color = "Blond";
+
+### Query 8: Publisher along with their hero count 
+### select publisher , count(*) from hero group by publisher;
+
+### Query 9 : Concatinating eye color and hair color 
+### select name,concat(eye_color," ",hair_color) hair_color from super_hero LIMIT 5;
+
+### Query 10: Selecting average weight of DC heroes 
+### select avg(weight) from super_hero where publisher LIKE "DC%";
+
+
+### Query 10
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
 
 
 
