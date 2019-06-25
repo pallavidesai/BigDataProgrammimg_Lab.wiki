@@ -6,6 +6,7 @@
 
 * To implement Map Reduce algorithm for finding Facebook common friends problem and run the Map Reduce job on Apache Hadoop.
 * To calculate a total number of occurrences of each term in documents
+* Creating a Hive Table and utilizing built in functions and executing queries 
 
 ## Approach 
 
