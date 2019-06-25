@@ -17,9 +17,13 @@
 * There will be user defined mapper function to which it will be passes to 
 * Reducer will pick up these intermediate values and will be passing the key 
 
+For example : This is what is fed to the mapper function 
+
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab1/Docs/1.JPG)
 
-![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab1/Docs/2.JPG)
+This will be the output of reducer function 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab1/Docs/2..JPG)
 
 ### Code Explanation 
 
