@@ -31,6 +31,8 @@
 
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/main.JPG)
 
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/pyo.jpeg)
+
 ## Output
 
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/1.jpeg)
