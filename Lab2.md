@@ -21,6 +21,78 @@
 
 ## Introduction 
 
+# Task 1
+
+## Approach 
+
+* Facebook has a list of friends
+* Friends are bi-directional thing on Facebook
+* Space is not the issue since they also have lots of disk space and they serve hundreds of millions of requests every day.    
+* When a person visits someone's profile, a person can see a list of friends that he/she have in common. 
+* I am going to use MapReduce so that I can calculate everyone's common friends once a day and store those results. 
+
+## Input 
+
+* First string mentioned in the text file is the id of a person 
+* Second string which is followed by space means that person with that ID is friend of former person  
+* Take an example 
+
+**0 1**
+This means that ID 0 and ID 1 are friends 
+
+**0 2**
+This means that ID 0 and ID 2 are friends 
+
+**1 2**
+This means that ID 1 and ID 2 are friends 
+
+## Map Phase 
+
+* This phase input is read and flatmapped string is sent to map function 
+* Map function goes through all lines and in for loop it will append each person's friend followed by space 
+* For example 
+
+**'0' '1 2'*** 
+**'1' '2'**
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/map.JPG)
+
+## Reduce Phase 
+
+* This phase key and value pair is sent to the reduce function 
+* Reduce function will map each combination of friends to their mutual friends 
+* For example 
+
+**'01' '2'**
+
+* This means that 0 and  have 2 in common 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/reduce.JPG)
+
+## Main
+
+* Main function is calling appropriate Map and Reduce functions
+* It will load the text file and call functions and write back to the text file 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/main.JPG)
+
+## Output 
+
+* This is the text files that contains mutual friends list
+* For example 
+
+**'01' '2'**
+
+* This means that 0 and  have 2 in common 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/1.JPG)
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/1o.JPG)
+
+* When i run python file, output files is created as shown below
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/pyo.JPG)
+
 # Task 2
 
 ## Approach 
