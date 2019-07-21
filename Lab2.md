@@ -25,6 +25,46 @@
 
 ## Approach 
 
+### Query 1 : Filter football matches that held in Pocitos Stadium
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2/1c.JPG)
+
+### Query 2 : Display all Group 1 matches
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2/2c.JPG)
+
+### Query 3 : All the times USA was in Group 1 Stage 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2/3c.JPG)
+
+### Query 4 : Describing mean, max, min of the Home_Team_Goals
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2/4c.JPG)
+
+### Query 5 : Sum of home goals scored and grouped by home team country 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2/5c.JPG)
+
+### Query 6 : Count the total no. of matches played in 2010
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2/6c.JPG)
+
+### Query 7 : pairing stage wise matches with Away_Team
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2/7c.JPG)
+
+### Query 8 : Display the max Home goals scored year wise
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2/8c.JPG)
+
+### Query 9 : Display the Min Home goals scored in each Stadium
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2/9c.JPG)
+
+### Query 10 : Sum of home goals scored in each phase stage
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2/10c.JPG)
+
 ## Output
 
 ### Query 1 : Filter football matches that held in Pocitos Stadium
