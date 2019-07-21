@@ -21,7 +21,23 @@
 
 ## Introduction 
 
-## Task 2
+# Task 2
+
+## Approach 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/map.JPG)
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/reduce.JPG)
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/main.JPG)
+
+## Output
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/1.jpeg)
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/1o.jpeg)
+
+# Task 2
 
 ## Approach 
 
