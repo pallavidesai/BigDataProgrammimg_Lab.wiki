@@ -11,13 +11,15 @@
 
 ## Objective 
 
-### Task 3
-
+* Finding  Facebook  common  friends using MapReduce 
+* When a person visits someone's profile, a person can see a list of friends that he/she have in common
 * Creating a Spark  Data Frame using worldcup data set
 * Trying  to  use  all  different Struct Type
 * Performing 10 intuitive questions in worldcup Dataset
 * Performing any 5 queries in Spark RDD’s and Spark Data Frames
 * Comparing the results
+* Performing Word-Count on Twitter Streaming Data using Spark
+* Performing Page Rank
 
 ## Introduction 
 
@@ -196,3 +198,86 @@
 ### Query 10 : Sum of home goals scored in each phase stage
 
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2/10.JPG)
+
+# Task 3 - Spark Streaming Task 
+
+## Prerequisites 
+
+* “tweepy” Package which we found on a Python Twitter developer site.
+* Twitter developer credentials to quickly grab the Twitter stream
+* The json.loads() method to find that “lang” key in the JSON version of the tweet.
+
+## Approach 
+
+* Step 1: Hooking up Apache Spark Streaming to an incoming Twitter Stream
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task3/key.jpeg)
+
+* Step 2: Filtering the stream for keywords.
+* Step 3: Capturing the tweets and filtering them by a specific tags 
+Here I have used folowing key words
+1. KCDC
+2. Kansas 
+3. Meme
+4. Area51
+
+
+
+* Step 4: Next step is to parse the incoming JSON and filtered using key lookup for key words used and checked for existence of those key words 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task3/json.jpeg)
+
+* Step 5: Writing that final filtered stream out to the console 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task3/main.jpeg)
+
+* Running that TweetRead.py shown above first
+* It just waits on localhost:5555 until the next script runs 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task3/9999.jpeg)
+
+* Running the next Python script we saved as twitter.py
+
+## Output 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task3/stream.jpeg)
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task3/wc.jpeg)
+
+# Task 4
+
+### Stating importance of using graphx on the chosen dataset
+
+* Dataset Chosen: Word Game Dataset 
+
+* The dataset contains 4 columns - author, word1, word2, source
+* Author is the person who wrote the second word as a reaction to the first word. 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/wordgame.JPG)
+
+### Creating Graph
+
+### Edge
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/edge.JPG)
+
+### Vertices
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/ver.JPG)
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/ev.JPG)
+
+### Creation of graph frame 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/cre.JPG)
+
+### Performimg pagerank 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/pagec.JPG)
+
+
+
+
+
+
+
