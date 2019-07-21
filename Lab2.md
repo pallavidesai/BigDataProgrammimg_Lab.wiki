@@ -37,14 +37,14 @@
 * Second string which is followed by space means that person with that ID is friend of former person  
 * Take an example 
 
-**0 1**
-This means that ID 0 and ID 1 are friends 
+* **0 1**
+* This means that ID 0 and ID 1 are friends 
 
-**0 2**
-This means that ID 0 and ID 2 are friends 
+* **0 2**
+* This means that ID 0 and ID 2 are friends 
 
-**1 2**
-This means that ID 1 and ID 2 are friends 
+* **1 2**
+* This means that ID 1 and ID 2 are friends 
 
 ## Map Phase 
 
@@ -63,7 +63,7 @@ This means that ID 1 and ID 2 are friends
 * Reduce function will map each combination of friends to their mutual friends 
 * For example 
 
-**'01' '2'**
+* **'01' '2'**
 
 * This means that 0 and  have 2 in common 
 
@@ -81,13 +81,13 @@ This means that ID 1 and ID 2 are friends
 * This is the text files that contains mutual friends list
 * For example 
 
-**'01' '2'**
+* **'01' '2'**
 
 * This means that 0 and  have 2 in common 
 
-![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/1.JPG)
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/1.JPEG)
 
-![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/1o.JPG)
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/1o.JPEG)
 
 * When i run python file, output files is created as shown below
 
