@@ -85,9 +85,9 @@
 
 * This means that 0 and  have 2 in common 
 
-![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/1.JPEG)
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/1.jpeg)
 
-![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/1o.JPEG)
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/1o.jpeg)
 
 * When i run python file, output files is created as shown below
 
