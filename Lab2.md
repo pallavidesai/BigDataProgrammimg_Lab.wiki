@@ -1,4 +1,4 @@
-.# Big Data Programming Lab 1
+# Big Data Programming Lab 1
 
 ## Submitted by: Pallavi Desai 
 
