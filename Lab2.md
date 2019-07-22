@@ -183,6 +183,21 @@
 
 # Task 2.1 - Queries in RDD and Dataframes 
 
+# Differences observed while executing RDD and Dataframe queries
+
+* For instance, in your Spark SQL string queries, you won’t know a syntax error until runtime (which could be costly), 
+* whereas in DataFrames and Datasets you can catch errors at compile time (which saves developer-time and costs).
+* if you invoke a function in DataFrame that is not part of the API, the compiler will catch it. 
+* However, it won’t detect a non-existing column name until runtime.
+
+* DataFrames as a collection of Datasets[Row] render a structured custom view into your semi-structured data. 
+* Hence are very easy to read and understand 
+* Whereas RDD are semi-structured format i.e JSON which may be conviniet for smaller dataset but definetlt isnt a great idea for huge dataset 
+
+Most of us have who work with structured data are accustomed to viewing and processing data in either columnar manner or accessing specific attributes within an object. With Dataset as a collection of Dataset[ElementType] typed objects, you seamlessly get both compile-time safety and custom view for strongly-typed JVM objects
+
+But this isnt the case in RDDs
+
 ## Approach 
 
 ### Query 1: Each year with its highest goal scored
