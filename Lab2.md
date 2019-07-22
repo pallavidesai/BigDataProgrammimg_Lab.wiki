@@ -213,7 +213,7 @@
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/1r.PNG)
 
 ### Dataframes
-https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/1.PNG
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/1.PNG)
 
 ### Query 2: Display of the matche playedis equal to highest match played
 
@@ -221,7 +221,7 @@ https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Tas
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/2r.PNG)
 
 ### Dataframes
-https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/2.PNG
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/2.PNG)
 
 ### Query 3: Matches that are played in England
 
@@ -229,7 +229,7 @@ https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Tas
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/3r.PNG)
 
 ### Dataframes
-https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/3.PNG
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/3.PNG)
 
 ### Query 4: Details of matches held in England, USA and France
 
@@ -237,7 +237,7 @@ https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Tas
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/4r.PNG)
 
 ### Dataframes
-https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/4.PNG
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/4.PNG)
 
 ### Query 5: Details of Runnersup country 
 
@@ -245,7 +245,7 @@ https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Tas
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/5r.PNG)
 
 ### Dataframes
-https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/5.PNG
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/5.PNG)
 
 # Task 3 - Spark Streaming Task 
 
