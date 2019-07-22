@@ -185,10 +185,9 @@
 
 # Differences observed while executing RDD and Dataframe queries
 
-* For instance, in your Spark SQL string queries, you won’t know a syntax error until runtime (which could be costly), 
-* whereas in DataFrames and Datasets you can catch errors at compile time (which saves developer-time and costs).
-* if you invoke a function in DataFrame that is not part of the API, the compiler will catch it. 
-* However, it won’t detect a non-existing column name until runtime.
+* When I was executing my RDD queries I did not know a syntax error until runtime which was very inconvenient for me.
+* But on the other hand in the DataFrames I was able to  catch errors at compile time which was very easy for me and made my coding easier
+* Anyways Dataframe also did not detect a non-existing column name until runtime.
 
 * DataFrames as a collection of Datasets[Row] render a structured custom view into your semi-structured data. 
 * Hence are very easy to read and understand 
