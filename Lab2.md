@@ -185,19 +185,27 @@
 
 # Differences observed while executing RDD and Dataframe queries
 
+## Observation 1
+
+* DataFrames are just collection of Datasets that are render as custom view that are structured
+* Hence are very easy to read and understand 
+* Whereas RDD are semi-structured format which are in fprm of JSON which may be conviniet for smaller dataset but definetlt isnt a great idea for huge dataset 
+
+## Observation 2
+
 * When I was executing my RDD queries I did not know a syntax error until runtime which was very inconvenient for me.
 * But on the other hand in the DataFrames I was able to  catch errors at compile time which was very easy for me and made my coding easier
 * Anyways Dataframe also did not detect a non-existing column name until runtime.
+* But this isnt the case in RDDs
 
-* DataFrames as a collection of Datasets[Row] render a structured custom view into your semi-structured data. 
-* Hence are very easy to read and understand 
-* Whereas RDD are semi-structured format i.e JSON which may be conviniet for smaller dataset but definetlt isnt a great idea for huge dataset 
+## Observation 3
 
-Most of us have who work with structured data are accustomed to viewing and processing data in either columnar manner or accessing specific attributes within an object. With Dataset as a collection of Dataset[ElementType] typed objects, you seamlessly get both compile-time safety and custom view for strongly-typed JVM objects
+* Almost everyone, especially me is so much familiar with structured data viewing and processing data.
+* Be it columnar manner or accessing specific attributes within an object. 
+* Dataframes are hence can say feels so familiar unlike RDDs.
 
-But this isnt the case in RDDs
 
-## Approach 
+## Approach : 
 
 ### Query 1: Each year with its highest goal scored
 
@@ -219,7 +227,7 @@ But this isnt the case in RDDs
 
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/5c.PNG)
 
-## Output
+## Visually representing those observations in Output
 
 ### Query 1: Each year with its highest goal scored
 
