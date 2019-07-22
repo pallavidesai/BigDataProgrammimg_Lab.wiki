@@ -99,24 +99,6 @@
 
 ## Approach 
 
-![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/map.JPG)
-
-![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/reduce.JPG)
-
-![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/main.JPG)
-
-![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/pyo.jpeg)
-
-## Output
-
-![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/1.jpeg)
-
-![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task1/1o.jpeg)
-
-# Task 2
-
-## Approach 
-
 ### Query 1 : Filter football matches that held in Pocitos Stadium
 
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2/1c.JPG)
@@ -198,6 +180,72 @@
 ### Query 10 : Sum of home goals scored in each phase stage
 
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2/10.JPG)
+
+# Task 2.1 - Queries in RDD and Dataframes 
+
+## Approach 
+
+### Query 1: Each year with its highest goal scored
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/1c.PNG)
+
+### Query 2: Display of the matche playedis equal to highest match played
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/2c.PNG)
+
+### Query 3: Matches that are played in England
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/3c.PNG)
+
+### Query 4: Details of matches held in England, USA and France
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/4c.PNG)
+
+### Query 5: Details of Runnersup country 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/5c.PNG)
+
+## Output
+
+### Query 1: Each year with its highest goal scored
+
+### RDD
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/1r.PNG)
+
+### Dataframes
+https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/1.PNG
+
+### Query 2: Display of the matche playedis equal to highest match played
+
+### RDD
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/2r.PNG)
+
+### Dataframes
+https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/2.PNG
+
+### Query 3: Matches that are played in England
+
+### RDD
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/3r.PNG)
+
+### Dataframes
+https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/3.PNG
+
+### Query 4: Details of matches held in England, USA and France
+
+### RDD
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/4r.PNG)
+
+### Dataframes
+https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/4.PNG
+
+### Query 5: Details of Runnersup country 
+
+### RDD
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/5r.PNG)
+
+### Dataframes
+https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task2.1/5.PNG
 
 # Task 3 - Spark Streaming Task 
 
