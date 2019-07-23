@@ -318,10 +318,14 @@ Here I have used folowing key words
 
 ### Stating importance of using graphx on the chosen dataset
 
-* Dataset Chosen: Word Game Dataset 
+#  Dataset Chosen: Nashville Dataset 
 
-* The dataset contains 4 columns - author, word1, word2, source
-* Author is the person who wrote the second word as a reaction to the first word. 
+### Group-edge CSV : Edge list for constructing a group-to-group graph. Weights represent shared members between groups
+### meta-groups.CSV : Information for each group, including name and category. 
+group_id can serve as index. 
+
+* I have taken group id as vertex
+* And I have taken group 1 and group 2 as source and destination for edges 
 
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/wordgame.JPG)
 
@@ -335,15 +339,16 @@ Here I have used folowing key words
 
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/ver.JPG)
 
-![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/ev.JPG)
 
-### Creation of graph frame 
+### Creation of edge and vertices 
 
-![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/cre.JPG)
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/e.JPG)
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/v.JPG)
 
 ### Performimg pagerank 
 
-![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/pagec.JPG)
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/cre.JPG)
 
 
 
