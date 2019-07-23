@@ -350,6 +350,12 @@ group_id can serve as index.
 
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/cre.JPG)
 
+### Output 
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/PagrRankOutput.JPG)
+
+![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/PagrRankOutput1.JPG)
+
 
 
 
