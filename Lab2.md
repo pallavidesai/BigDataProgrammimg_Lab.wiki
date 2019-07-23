@@ -327,7 +327,8 @@ group_id can serve as index.
 * I have taken group id as vertex
 * And I have taken group 1 and group 2 as source and destination for edges 
 
-![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/wordgame.JPG)
+* Importance of using graphx is given the edge src and dst, we are going to find how assosiated is one group to another.
+* There is a field called weight which determines that, group 1 and group 2 are the columns that we consider as source and destination.
 
 ### Creating Graph
 
