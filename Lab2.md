@@ -354,7 +354,20 @@ group_id can serve as index.
 
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/PagrRankOutput.JPG)
 
+### Edge Pagerank
+
 ![](https://github.com/pallavidesai/BigDataProgrammimg_Lab/blob/master/Lab2/docs/Task4/PagrRankOutput1.JPG)
+
+## References 
+
+* [https://www.kaggle.com/stkbailey/nashville-meetup/downloads/nashville-meetup.zip/5#group-edges.csv](https://www.kaggle.com/stkbailey/nashville-meetup/downloads/nashville-meetup.zip/5#group-edges.csv)
+
+* [https://www.linkedin.com/pulse/apache-spark-streaming-twitter-python-laurent-weichberger/](https://www.linkedin.com/pulse/apache-spark-streaming-twitter-python-laurent-weichberger/)
+
+* [https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv](https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv)
+
+* [https://snap.stanford.edu/data/egonets-Facebook.html](https://snap.stanford.edu/data/egonets-Facebook.html)
+
 
 
 
